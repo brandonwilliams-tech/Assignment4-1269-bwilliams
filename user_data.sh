@@ -2,6 +2,7 @@
 # System Updates
 yum update -y
 yum install -y docker amazon-cloudwatch-agent
+yum install -y git
 
 # Configure System Limits
 cat > /etc/security/limits.d/custom.conf <<EOL
