@@ -24,7 +24,7 @@ mkdir -p /opt/application
 cd /opt/application
 
 # Clone application repository
-git clone https://github.com/your-repo/your-app.git .
+git clone https://github.com/brandonwilliams-tech/Assignment4-1269-bwilliams.git .
 
 # Setup Docker Compose service
 cat > /etc/systemd/system/docker-compose-app.service <<EOL
